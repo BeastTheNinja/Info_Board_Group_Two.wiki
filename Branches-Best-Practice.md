@@ -21,7 +21,7 @@
 
 ***
 
-* Steps:
+## Steps:
 * Branch off from develop
 * Work & commit changes
 * Push your branch
