@@ -79,23 +79,24 @@ Som afslutning på opgaven skal hver gruppe præsentere deres site for klassen. 
 ## Mappe Struktur
 ***
 
-`
-Assets,
-CSS,
-main.css
-main.css.map
-`
-`
-Assets,
-JS,
-Controllers => index.js,
-router => index.js,
-View => Atoms => index.js
-View => molycules => index.js
-View => organism => index.js
-modules => index.js
-utils => index.js
-App.js
-`
-
-
+* Assets/
+*   CSS/
+*     - main.css
+*     - main.css.map
+*   JS/
+*     Controllers/
+*       - index.js
+*     router/
+*       - index.js
+*     View/
+*       Atoms/
+*         - index.js
+*       molycules/
+*         - index.js
+*       organism/
+*         - index.js
+*     modules/
+*       - index.js
+*     utils/
+*       - index.js
+*   - App.js
