@@ -14,3 +14,16 @@
 * All feature branches are merged here first.
 * When stable, develop → main.
 
+3. Feature Branches (per task)
+* Each developer works on their own feature branch:
+* Name: feature/<short-description>
+* e.g. feature/login-form, feature/cart-api, feature/user-profile
+
+***
+
+* Steps:
+> Branch off from develop
+> Work & commit changes
+> Push your branch
+> Open a Pull Request to develop
+> Code review + merge after approval
