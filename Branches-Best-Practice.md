@@ -22,8 +22,8 @@
 ***
 
 * Steps:
-> Branch off from develop
-> Work & commit changes
-> Push your branch
-> Open a Pull Request to develop
-> Code review + merge after approval
+* Branch off from develop
+* Work & commit changes
+* Push your branch
+* Open a Pull Request to develop
+* Code review + merge after approval
